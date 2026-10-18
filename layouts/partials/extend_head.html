@@ -68,6 +68,23 @@ window.MathJax = {
 {{- end }}
 
 <style>
+{{- if eq .File.BaseFileName "001_selfpoetry" }}
+/* The self-portrait is a poem-first page. */
+.self-portrait-poem {
+  max-width: 42rem;
+  margin: 3.5rem auto 4rem;
+  text-align: center;
+}
+.self-portrait-poem p {
+  margin: 0;
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif;
+  font-size: clamp(1.25rem, 2.8vw, 1.7rem);
+  line-height: 2.25;
+  letter-spacing: .08em;
+  color: var(--primary);
+}
+{{- end }}
+
 /* ── Block-level line numbers (paragraphs, headings, lists, blockquotes) ── */
 .post-content { counter-reset: block-num; }
 .post-content > h1,
