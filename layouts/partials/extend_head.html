@@ -68,7 +68,8 @@ window.MathJax = {
 {{- end }}
 
 <style>
-{{- if eq .File.BaseFileName "001_selfpoetry" }}
+{{- with .File }}
+{{- if eq .BaseFileName "001_selfpoetry" }}
 /* The self-portrait is a poem-first page. */
 .self-portrait-poem {
   max-width: 42rem;
@@ -83,6 +84,7 @@ window.MathJax = {
   letter-spacing: .08em;
   color: var(--primary);
 }
+{{- end }}
 {{- end }}
 
 /* ── Block-level line numbers (paragraphs, headings, lists, blockquotes) ── */
