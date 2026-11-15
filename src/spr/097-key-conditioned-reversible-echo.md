@@ -3,7 +3,7 @@ title: "[SPR-097] 从 Echo 到可逆分裂：让 Key 参与隐态的联合变换
 date: 2026-11-15
 lastmod: 2026-11-15
 weight: 97
-author: Houming818 & Trinity (Codex)
+author: Nio(Houming818) & Trinity (GPT-6.1 Terra)
 description: "从词向量和单层 echo 出发，设计以多 Key 与注意力为条件的左右隐态联合变换，讨论逆向读取、可观察性和实验配置。"
 keywords: [TreeHeap, Echo, Key, Attention, 可逆变换, Embedding, 隐态]
 tags: [SPR, TreeHeap, Echo, Attention, 研究设计]
