@@ -33,7 +33,7 @@ unsafe = true
 
 [params]
 defaultTheme = "dark"
-description = "TreeHeap 是一种以递归树堆、FOLD/UNFOLD、多分辨率退火和可证伪实验为核心的开放 AI 架构研究。GrepCode 公开 SPR 研究日志、数学定义、代码、失败记录与实验结果。"
+description = "TreeHeap 是一种以递归树堆、FOLD/UNFOLD、多分辨率退火和可证伪实验为核心的免费 AI 架构研究。GrepCode 公开 SPR 研究日志、数学定义、代码、失败记录与实验结果。"
 keywords = ["TreeHeap", "SPR", "递归树堆", "人工智能架构", "FOLD", "UNFOLD", "多分辨率", "私有协议", "ARA", "可证伪实验"]
 images = ["/img/treeheap-research-series.png"]
 ShowReadingTime = false

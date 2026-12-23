@@ -1,5 +1,5 @@
 ---
-title: GrepCode | TreeHeap 开放 AI 架构研究与实验日志
+title: GrepCode | TreeHeap 免费 AI 架构研究与实验日志
 author: HM
 keywords: TreeHeap, SPR, 递归树堆, AI架构, FOLD, UNFOLD, ARA, 代码, 人工智能研究
 description: "GrepCode 公开 TreeHeap 递归树堆 AI 架构的数学定义、FOLD/UNFOLD 算子、训练代码、可证伪实验、失败记录和阶段性结论。"
