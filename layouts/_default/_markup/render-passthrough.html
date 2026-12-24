@@ -1,0 +1,3 @@
+{{- /* 构建期把数学公式渲染成 MathML，避免依赖 2MB 客户端脚本 */ -}}
+{{- $opts := dict "display" (eq .Type "block") "output" "mathml" "throwOnError" false "strict" "ignore" -}}
+{{- with transform.ToMath .Inner $opts }}{{ . }}{{ else }}<code>{{ .Inner }}</code>{{ end -}}
